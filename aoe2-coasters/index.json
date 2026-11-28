@@ -1,0 +1,2007 @@
+[
+ {
+  "id": "achaemenids",
+  "name": "Achaemenids",
+  "colors": [
+   {
+    "name": "Indigo Purple",
+    "hex": "#482960",
+    "source": "#352A50",
+    "count": 48331
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#B7954F",
+    "count": 41120
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#181116",
+    "count": 13635
+   },
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#534530",
+    "count": 5791
+   }
+  ]
+ },
+ {
+  "id": "armenians",
+  "name": "Armenians",
+  "colors": [
+   {
+    "name": "Maroon Red",
+    "hex": "#9D2235",
+    "source": "#621A34",
+    "count": 70128
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#987539",
+    "count": 23362,
+    "keep": true
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#DDD5D8",
+    "count": 14271
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#73454D",
+    "count": 4890,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "athenians",
+  "name": "Athenians",
+  "colors": [
+   {
+    "name": "Navy Blue",
+    "hex": "#0C2340",
+    "source": "#272C48",
+    "count": 43661,
+    "keep": true
+   },
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#545456",
+    "count": 29319
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#A4A4A2",
+    "count": 20777
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#656567",
+    "count": 18429
+   }
+  ]
+ },
+ {
+  "id": "aztecs",
+  "name": "Aztecs",
+  "colors": [
+   {
+    "name": "Mistletoe Green",
+    "hex": "#3F8E43",
+    "source": "#368042",
+    "count": 44162,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#CAA34C",
+    "count": 39758,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#7E834C",
+    "count": 12454,
+    "keep": true
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#86553F",
+    "count": 6583
+   },
+   {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "source": "#DCD4CC",
+    "count": 4256
+   }
+  ]
+ },
+ {
+  "id": "bengalis",
+  "name": "Bengalis",
+  "colors": [
+   {
+    "name": "Yellow",
+    "hex": "#F4EE2A",
+    "source": "#C3AC0A",
+    "count": 59961
+   },
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#737373",
+    "count": 23018
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#BB3802",
+    "count": 15001
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#5C3809",
+    "count": 8916,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "berbers",
+  "name": "Berbers",
+  "colors": [
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#5C4033",
+    "count": 85132
+   },
+   {
+    "name": "Beige",
+    "hex": "#F7E6DE",
+    "source": "#C5AE98",
+    "count": 15298,
+    "keep": true
+   },
+   {
+    "name": "Cyan",
+    "hex": "#0086D6",
+    "source": "#24728D",
+    "count": 5226,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#A68C79",
+    "count": 3425,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "bohemians",
+  "name": "Bohemians",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#39322B",
+    "count": 31777,
+    "keep": true
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#C7C6C5",
+    "count": 22992
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#A0872E",
+    "count": 20567,
+    "keep": true
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#A84343",
+    "count": 18259
+   }
+  ]
+ },
+ {
+  "id": "britons",
+  "name": "Britons",
+  "colors": [
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#AD1A18",
+    "count": 41136
+   },
+   {
+    "name": "Dark Gray",
+    "hex": "#545454",
+    "source": "#666565",
+    "count": 19608,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#C9A255",
+    "count": 19499
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#954C31",
+    "count": 8746,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "bulgarians",
+  "name": "Bulgarians",
+  "colors": [
+   {
+    "name": "Sunflower Yellow",
+    "hex": "#FEC600",
+    "source": "#AF8912",
+    "count": 68948
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#4C411F",
+    "count": 36500
+   }
+  ]
+ },
+ {
+  "id": "burgundians",
+  "name": "Burgundians",
+  "colors": [
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#B9B7B6",
+    "count": 42510
+   },
+   {
+    "name": "Maroon Red",
+    "hex": "#9D2235",
+    "source": "#862F44",
+    "count": 28600,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#A88348",
+    "count": 15685,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#81683E",
+    "count": 5317,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "burmese",
+  "name": "Burmese",
+  "colors": [
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#C99242",
+    "count": 77254,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#9F722E",
+    "count": 22780,
+    "keep": true
+   },
+   {
+    "name": "Mistletoe Green",
+    "hex": "#3F8E43",
+    "source": "#669A5D",
+    "count": 1926
+   }
+  ]
+ },
+ {
+  "id": "byzantines",
+  "name": "Byzantines",
+  "colors": [
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#AC362C",
+    "count": 30509,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#CEA738",
+    "count": 28305
+   },
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#666360",
+    "count": 23204,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#6C4B35",
+    "count": 3184,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "celts",
+  "name": "Celts",
+  "colors": [
+   {
+    "name": "Mistletoe Green",
+    "hex": "#3F8E43",
+    "source": "#305726",
+    "count": 49452
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#A8ABA7",
+    "count": 30904
+   },
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#8B6835",
+    "count": 18385,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#2B3116",
+    "count": 7427,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "chinese",
+  "name": "Chinese",
+  "colors": [
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#95250E",
+    "count": 58352
+   },
+   {
+    "name": "Sunflower Yellow",
+    "hex": "#FEC600",
+    "source": "#C08316",
+    "count": 37642,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#94530F",
+    "count": 11148,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "cumans",
+  "name": "Cumans",
+  "colors": [
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#787673",
+    "count": 63333
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#D1BA6B",
+    "count": 10106
+   },
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#775F37",
+    "count": 9846,
+    "keep": true
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#EAEAE9",
+    "count": 8630
+   }
+  ]
+ },
+ {
+  "id": "danes",
+  "name": "Danes",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#261716",
+    "count": 57831,
+    "keep": true
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#B00101",
+    "count": 40215
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#858282",
+    "count": 4588,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "dravidians",
+  "name": "Dravidians",
+  "colors": [
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#4C4B44",
+    "count": 73319
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#2D483F",
+    "count": 11609,
+    "keep": true
+   },
+   {
+    "name": "Turquoise",
+    "hex": "#00B1B7",
+    "source": "#0B9998",
+    "count": 6368,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#806C38",
+    "count": 3920,
+    "keep": true
+   },
+   {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "source": "#B8B6AE",
+    "count": 2864,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "ethiopians",
+  "name": "Ethiopians",
+  "colors": [
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#AB8A37",
+    "count": 52346,
+    "keep": true
+   },
+   {
+    "name": "Brown",
+    "hex": "#9D432C",
+    "source": "#75301B",
+    "count": 39989,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#976830",
+    "count": 9897,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "franks",
+  "name": "Franks",
+  "colors": [
+   {
+    "name": "Cobalt Blue",
+    "hex": "#0056B8",
+    "source": "#43628A",
+    "count": 53867
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#B19358",
+    "count": 33899,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#656A69",
+    "count": 4848,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "georgians",
+  "name": "Georgians",
+  "colors": [
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#8D2827",
+    "count": 33359,
+    "keep": true
+   },
+   {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "source": "#C7C1C1",
+    "count": 30015
+   },
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#6B6866",
+    "count": 21144,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#5C5855",
+    "count": 2620,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "goths",
+  "name": "Goths",
+  "colors": [
+   {
+    "name": "Cobalt Blue",
+    "hex": "#0056B8",
+    "source": "#155173",
+    "count": 48171,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#8B6839",
+    "count": 19769,
+    "keep": true
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#8E4646",
+    "count": 13860,
+    "keep": true
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#716768",
+    "count": 13391,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#4D4F5C",
+    "count": 11168,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "gurjaras",
+  "name": "Gurjaras",
+  "colors": [
+   {
+    "name": "Brown",
+    "hex": "#9D432C",
+    "source": "#915719",
+    "count": 42701,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#A68D35",
+    "count": 31517,
+    "keep": true
+   },
+   {
+    "name": "Mistletoe Green",
+    "hex": "#3F8E43",
+    "source": "#2C742A",
+    "count": 18418
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#6E6025",
+    "count": 14207,
+    "keep": true
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#77726A",
+    "count": 5648,
+    "keep": true
+   },
+   {
+    "name": "Dark Gray",
+    "hex": "#545454",
+    "source": "#191403",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "hindustanis",
+  "name": "Hindustanis",
+  "colors": [
+   {
+    "name": "Mistletoe Green",
+    "hex": "#3F8E43",
+    "source": "#406318",
+    "count": 57926
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#A48E3C",
+    "count": 23338,
+    "keep": true
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#C15C4A",
+    "count": 12196
+   },
+   {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "source": "#E1DCD7",
+    "count": 6232
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#97814E",
+    "count": 4852,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "huns",
+  "name": "Huns",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#2C2824",
+    "count": 63702
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#A61C1B",
+    "count": 37562
+   },
+   {
+    "name": "Dark Gray",
+    "hex": "#545454",
+    "source": "#272420",
+    "count": 4320,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "incas",
+  "name": "Incas",
+  "colors": [
+   {
+    "name": "Sunflower Yellow",
+    "hex": "#FEC600",
+    "source": "#BF9116",
+    "count": 63068
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#AE0302",
+    "count": 15721
+   },
+   {
+    "name": "Cobalt Blue",
+    "hex": "#0056B8",
+    "source": "#2C6DD3",
+    "count": 12010
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#6E3B2C",
+    "count": 11044,
+    "keep": true
+   },
+   {
+    "name": "Mistletoe Green",
+    "hex": "#3F8E43",
+    "source": "#136400",
+    "count": 3221
+   }
+  ]
+ },
+ {
+  "id": "italians",
+  "name": "Italians",
+  "colors": [
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#B33B37",
+    "count": 30758,
+    "keep": true
+   },
+   {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "source": "#B8A48F",
+    "count": 25716
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#896D32",
+    "count": 17062,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#865C36",
+    "count": 5647,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "japanese",
+  "name": "Japanese",
+  "colors": [
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#D2B356",
+    "count": 43173
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#695F45",
+    "count": 36655,
+    "keep": true
+   },
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#717171",
+    "count": 26931,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "jurchens",
+  "name": "Jurchens",
+  "colors": [
+   {
+    "name": "Yellow",
+    "hex": "#F4EE2A",
+    "source": "#CDB41C",
+    "count": 35540
+   },
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#836011",
+    "count": 13417,
+    "keep": true
+   },
+   {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "source": "#EAEBEB",
+    "count": 12925
+   },
+   {
+    "name": "Mistletoe Green",
+    "hex": "#3F8E43",
+    "source": "#429045",
+    "count": 12483
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#BB0101",
+    "count": 12241
+   },
+   {
+    "name": "Dark Gray",
+    "hex": "#545454",
+    "source": "#6D6E70",
+    "count": 11420
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#292123",
+    "count": 7354
+   }
+  ]
+ },
+ {
+  "id": "khitans",
+  "name": "Khitans",
+  "colors": [
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#4C3B1C",
+    "count": 56379
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#C1A247",
+    "count": 27103
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#1B130A",
+    "count": 17866
+   },
+   {
+    "name": "Bronze",
+    "hex": "#847D48",
+    "source": "#85672B",
+    "count": 10675
+   },
+   {
+    "name": "Beige",
+    "hex": "#F7E6DE",
+    "source": "#B7BAA1",
+    "count": 1782
+   }
+  ]
+ },
+ {
+  "id": "khmer",
+  "name": "Khmer",
+  "colors": [
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#5A3A0F",
+    "count": 54273
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#A66D18",
+    "count": 25734
+   },
+   {
+    "name": "Sunflower Yellow",
+    "hex": "#FEC600",
+    "source": "#F3B025",
+    "count": 13541
+   },
+   {
+    "name": "Yellow",
+    "hex": "#F4EE2A",
+    "source": "#FEE530",
+    "count": 3566
+   }
+  ]
+ },
+ {
+  "id": "koreans",
+  "name": "Koreans",
+  "colors": [
+   {
+    "name": "Cyan",
+    "hex": "#0086D6",
+    "source": "#325C94",
+    "count": 38931
+   },
+   {
+    "name": "Pink",
+    "hex": "#F55A74",
+    "source": "#D12A4B",
+    "count": 37867
+   },
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#898480",
+    "count": 16639,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#392430",
+    "count": 13794,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "lithuanians",
+  "name": "Lithuanians",
+  "colors": [
+   {
+    "name": "Brown",
+    "hex": "#9D432C",
+    "source": "#AF4638",
+    "count": 39545
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#E4BD4B",
+    "count": 19719
+   },
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#767070",
+    "count": 18036,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#905333",
+    "count": 7401,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "macedonians",
+  "name": "Macedonians",
+  "colors": [
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#7C5932",
+    "count": 75055,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#9B7848",
+    "count": 53017,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "magyars",
+  "name": "Magyars",
+  "colors": [
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#B9B9B7",
+    "count": 26067
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#BF3A39",
+    "count": 22610
+   },
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#63605D",
+    "count": 18046,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#735A58",
+    "count": 6074,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "malay",
+  "name": "Malay",
+  "colors": [
+   {
+    "name": "Brown",
+    "hex": "#9D432C",
+    "source": "#7B532C",
+    "count": 69727
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#98753F",
+    "count": 22786,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#8E6D38",
+    "count": 10965,
+    "keep": true
+   },
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#6F6E6C",
+    "count": 3854,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "malians",
+  "name": "Malians",
+  "colors": [
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#9F8E72",
+    "count": 36261,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#2D240E",
+    "count": 21421,
+    "keep": true
+   },
+   {
+    "name": "Brown",
+    "hex": "#9D432C",
+    "source": "#743817",
+    "count": 21365,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#B5872B",
+    "count": 17077,
+    "keep": true
+   },
+   {
+    "name": "Yellow",
+    "hex": "#F4EE2A",
+    "source": "#B09403",
+    "count": 9727,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "mapuche",
+  "name": "Mapuche",
+  "colors": [
+   {
+    "name": "Cobalt Blue",
+    "hex": "#0056B8",
+    "source": "#1159AC",
+    "count": 39610,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#C09135",
+    "count": 38064,
+    "keep": true
+   },
+   {
+    "name": "Bronze",
+    "hex": "#847D48",
+    "source": "#7C6135",
+    "count": 17944,
+    "keep": true
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#DDDAD6",
+    "count": 8026,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#725D3E",
+    "count": 5945,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "mayans",
+  "name": "Mayans",
+  "colors": [
+   {
+    "name": "Cobalt Blue",
+    "hex": "#0056B8",
+    "source": "#266597",
+    "count": 41606
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#372F27",
+    "count": 24109,
+    "keep": true
+   },
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#6A4722",
+    "count": 15827
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#C43B31",
+    "count": 7905
+   },
+   {
+    "name": "Sunflower Yellow",
+    "hex": "#FEC600",
+    "source": "#D69815",
+    "count": 6224
+   }
+  ]
+ },
+ {
+  "id": "mongols",
+  "name": "Mongols",
+  "colors": [
+   {
+    "name": "Cyan",
+    "hex": "#0086D6",
+    "source": "#447291",
+    "count": 65850,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#A9905A",
+    "count": 36854,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#444B4B",
+    "count": 3296,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "muisca",
+  "name": "Muisca",
+  "colors": [
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#D7A643",
+    "count": 43594,
+    "keep": true
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#B03618",
+    "count": 30375
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#553317",
+    "count": 14857,
+    "keep": true
+   },
+   {
+    "name": "Cobalt Blue",
+    "hex": "#0056B8",
+    "source": "#3D7EC2",
+    "count": 11916
+   },
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#AC9B8B",
+    "count": 3757
+   }
+  ]
+ },
+ {
+  "id": "persians",
+  "name": "Persians",
+  "colors": [
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#CBA453",
+    "count": 62232,
+    "keep": true
+   },
+   {
+    "name": "Indigo Purple",
+    "hex": "#482960",
+    "source": "#6E3456",
+    "count": 45212
+   },
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#714D3D",
+    "count": 4257
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#6A3636",
+    "count": 2957,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "poles",
+  "name": "Poles",
+  "colors": [
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#B91D1C",
+    "count": 44934
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#CDC8C8",
+    "count": 19985
+   },
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#666666",
+    "count": 17837,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#856056",
+    "count": 8790,
+    "keep": true
+   },
+   {
+    "name": "Sunflower Yellow",
+    "hex": "#FEC600",
+    "source": "#E7BB1F",
+    "count": 1224
+   }
+  ]
+ },
+ {
+  "id": "portuguese",
+  "name": "Portuguese",
+  "colors": [
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#AA2423",
+    "count": 42170
+   },
+   {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "source": "#DEE0E2",
+    "count": 26790
+   },
+   {
+    "name": "Cobalt Blue",
+    "hex": "#0056B8",
+    "source": "#3661B0",
+    "count": 9646
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#89767E",
+    "count": 9091,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#A97C49",
+    "count": 7956,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "puru",
+  "name": "Puru",
+  "colors": [
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#684831",
+    "count": 58533
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#271A10",
+    "count": 39104
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#C28860",
+    "count": 18471
+   }
+  ]
+ },
+ {
+  "id": "romans",
+  "name": "Romans",
+  "colors": [
+   {
+    "name": "Sunflower Yellow",
+    "hex": "#FEC600",
+    "source": "#A27F14",
+    "count": 67634,
+    "keep": true
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#7F2825",
+    "count": 42365
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#643921",
+    "count": 9493,
+    "keep": true
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#868480",
+    "count": 5786,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "saracens",
+  "name": "Saracens",
+  "colors": [
+   {
+    "name": "Dark Gray",
+    "hex": "#545454",
+    "source": "#444341",
+    "count": 56927,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#AD8C3F",
+    "count": 39453,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#5C4D31",
+    "count": 9166,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "saxons",
+  "name": "Saxons",
+  "colors": [
+   {
+    "name": "Brown",
+    "hex": "#9D432C",
+    "source": "#8A2B2B",
+    "count": 39566
+   },
+   {
+    "name": "Sunflower Yellow",
+    "hex": "#FEC600",
+    "source": "#A2832E",
+    "count": 19959,
+    "keep": true
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#C8C8C8",
+    "count": 15915
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#4A2D2B",
+    "count": 9973,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "shu",
+  "name": "Shu",
+  "colors": [
+   {
+    "name": "Mistletoe Green",
+    "hex": "#3F8E43",
+    "source": "#2B611E",
+    "count": 30203,
+    "keep": true
+   },
+   {
+    "name": "Dark Gray",
+    "hex": "#545454",
+    "source": "#343534",
+    "count": 28700,
+    "keep": true
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#8E908E",
+    "count": 28264,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#233120",
+    "count": 10505,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "sicilians",
+  "name": "Sicilians",
+  "colors": [
+   {
+    "name": "Cobalt Blue",
+    "hex": "#0056B8",
+    "source": "#5273BC",
+    "count": 24445
+   },
+   {
+    "name": "Gray",
+    "hex": "#8E9089",
+    "source": "#6D6D6E",
+    "count": 18689,
+    "keep": true
+   },
+   {
+    "name": "Maroon Red",
+    "hex": "#9D2235",
+    "source": "#A21A2E",
+    "count": 10161
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#BFBEBF",
+    "count": 8780
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#584E58",
+    "count": 6410,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "slavs",
+  "name": "Slavs",
+  "colors": [
+   {
+    "name": "Navy Blue",
+    "hex": "#0C2340",
+    "source": "#3A576A",
+    "count": 76662
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#B4944A",
+    "count": 28733,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "spanish",
+  "name": "Spanish",
+  "colors": [
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#C39846",
+    "count": 33266,
+    "keep": true
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#B89996",
+    "count": 23772,
+    "keep": true
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#B05547",
+    "count": 16522,
+    "keep": true
+   },
+   {
+    "name": "Maroon Red",
+    "hex": "#9D2235",
+    "source": "#AE7588",
+    "count": 11044
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#C48B6F",
+    "count": 9629,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "spartans",
+  "name": "Spartans",
+  "colors": [
+   {
+    "name": "Bronze",
+    "hex": "#847D48",
+    "source": "#937648",
+    "count": 65670
+   },
+   {
+    "name": "Brown",
+    "hex": "#9D432C",
+    "source": "#611A10",
+    "count": 34252,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#45301C",
+    "count": 12533,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "tatars",
+  "name": "Tatars",
+  "colors": [
+   {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "source": "#D2D1D0",
+    "count": 73591
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#B28427",
+    "count": 16507,
+    "keep": true
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#E71D1D",
+    "count": 12253
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#A27E40",
+    "count": 3198,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "teutons",
+  "name": "Teutons",
+  "colors": [
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#B78649",
+    "count": 50725
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#3B3936",
+    "count": 22451
+   },
+   {
+    "name": "Maroon Red",
+    "hex": "#9D2235",
+    "source": "#882D2C",
+    "count": 17673,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "thracians",
+  "name": "Thracians",
+  "colors": [
+   {
+    "name": "Brown",
+    "hex": "#9D432C",
+    "source": "#843529",
+    "count": 68071
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#3E312E",
+    "count": 21378
+   },
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#411813",
+    "count": 10060
+   },
+   {
+    "name": "Beige",
+    "hex": "#F7E6DE",
+    "source": "#D5C5B9",
+    "count": 6648
+   }
+  ]
+ },
+ {
+  "id": "tupi",
+  "name": "Tupi",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#2D2612",
+    "count": 30031,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#BD953A",
+    "count": 22508,
+    "keep": true
+   },
+   {
+    "name": "Mistletoe Green",
+    "hex": "#3F8E43",
+    "source": "#4B7D38",
+    "count": 22420,
+    "keep": true
+   },
+   {
+    "name": "Bronze",
+    "hex": "#847D48",
+    "source": "#715732",
+    "count": 17910,
+    "keep": true
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#BA311B",
+    "count": 15271,
+    "keep": true
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#988978",
+    "count": 1142,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "turks",
+  "name": "Turks",
+  "colors": [
+   {
+    "name": "Mistletoe Green",
+    "hex": "#3F8E43",
+    "source": "#2E6322",
+    "count": 70676
+   },
+   {
+    "name": "Sunflower Yellow",
+    "hex": "#FEC600",
+    "source": "#C29B2C",
+    "count": 32143,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#826F2E",
+    "count": 3196,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "varangians",
+  "name": "Varangians",
+  "colors": [
+   {
+    "name": "Sunflower Yellow",
+    "hex": "#FEC600",
+    "source": "#C4AD25",
+    "count": 40954
+   },
+   {
+    "name": "Cobalt Blue",
+    "hex": "#0056B8",
+    "source": "#094590",
+    "count": 40496
+   },
+   {
+    "name": "Cyan",
+    "hex": "#0086D6",
+    "source": "#5695C1",
+    "count": 10692
+   },
+   {
+    "name": "Navy Blue",
+    "hex": "#0C2340",
+    "source": "#0C1121",
+    "count": 6928
+   },
+   {
+    "name": "Cocoa Brown",
+    "hex": "#6F5034",
+    "source": "#493E18",
+    "count": 3539
+   }
+  ]
+ },
+ {
+  "id": "vietnamese",
+  "name": "Vietnamese",
+  "colors": [
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#B78B22",
+    "count": 55730,
+    "keep": true
+   },
+   {
+    "name": "Cyan",
+    "hex": "#0086D6",
+    "source": "#137496",
+    "count": 28521
+   },
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#AD0500",
+    "count": 16771
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#635C3A",
+    "count": 8825,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "vikings",
+  "name": "Vikings",
+  "colors": [
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#9D2520",
+    "count": 73148
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#CE924E",
+    "count": 27059
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#130707",
+    "count": 6480
+   }
+  ]
+ },
+ {
+  "id": "wei",
+  "name": "Wei",
+  "colors": [
+   {
+    "name": "Cyan",
+    "hex": "#0086D6",
+    "source": "#597290",
+    "count": 29517,
+    "keep": true
+   },
+   {
+    "name": "Dark Gray",
+    "hex": "#545454",
+    "source": "#3D3932",
+    "count": 29135,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#BA9846",
+    "count": 21017,
+    "keep": true
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#9C7B3B",
+    "count": 5895,
+    "keep": true
+   }
+  ]
+ },
+ {
+  "id": "wu",
+  "name": "Wu",
+  "colors": [
+   {
+    "name": "Red",
+    "hex": "#C12E1F",
+    "source": "#A01412",
+    "count": 36426
+   },
+   {
+    "name": "Black",
+    "hex": "#000000",
+    "source": "#27221A",
+    "count": 36365,
+    "keep": true
+   },
+   {
+    "name": "Gold",
+    "hex": "#E4BD68",
+    "source": "#C6A236",
+    "count": 20901,
+    "keep": true
+   },
+   {
+    "name": "Light Gray",
+    "hex": "#D1D3D5",
+    "source": "#D4D3CF",
+    "count": 5125
+   }
+  ]
+ }
+]
