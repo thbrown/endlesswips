@@ -69,14 +69,14 @@
     "name": "Navy Blue",
     "hex": "#0C2340",
     "source": "#272C48",
-    "count": 43661,
+    "count": 43660,
     "keep": true
    },
    {
     "name": "Gray",
     "hex": "#8E9089",
     "source": "#545456",
-    "count": 29319
+    "count": 29322
    },
    {
     "name": "Light Gray",
@@ -88,7 +88,7 @@
     "name": "Black",
     "hex": "#000000",
     "source": "#656567",
-    "count": 18429
+    "count": 18430
    }
   ]
  },
@@ -100,34 +100,34 @@
     "name": "Mistletoe Green",
     "hex": "#3F8E43",
     "source": "#368042",
-    "count": 44162,
+    "count": 44211,
     "keep": true
    },
    {
     "name": "Gold",
     "hex": "#E4BD68",
     "source": "#CAA34C",
-    "count": 39758,
+    "count": 39688,
     "keep": true
    },
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#7E834C",
-    "count": 12454,
+    "source": "#7F844C",
+    "count": 12453,
     "keep": true
    },
    {
     "name": "Red",
     "hex": "#C12E1F",
-    "source": "#86553F",
-    "count": 6583
+    "source": "#85553F",
+    "count": 6596
    },
    {
     "name": "White",
     "hex": "#FFFFFF",
     "source": "#DCD4CC",
-    "count": 4256
+    "count": 4261
    }
   ]
  },
@@ -144,8 +144,8 @@
    {
     "name": "Gray",
     "hex": "#8E9089",
-    "source": "#737373",
-    "count": 23018
+    "source": "#747474",
+    "count": 23024
    },
    {
     "name": "Red",
@@ -273,7 +273,7 @@
     "name": "Black",
     "hex": "#000000",
     "source": "#4C411F",
-    "count": 36500
+    "count": 36520
    }
   ]
  },
@@ -318,14 +318,14 @@
     "name": "Gold",
     "hex": "#E4BD68",
     "source": "#C99242",
-    "count": 77254,
+    "count": 77256,
     "keep": true
    },
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#9F722E",
-    "count": 22780,
+    "source": "#9F732E",
+    "count": 22762,
     "keep": true
    },
    {
@@ -377,7 +377,7 @@
     "name": "Mistletoe Green",
     "hex": "#3F8E43",
     "source": "#305726",
-    "count": 49452
+    "count": 49501
    },
    {
     "name": "Light Gray",
@@ -388,15 +388,15 @@
    {
     "name": "Cocoa Brown",
     "hex": "#6F5034",
-    "source": "#8B6835",
-    "count": 18385,
+    "source": "#8C6936",
+    "count": 18284,
     "keep": true
    },
    {
     "name": "Black",
     "hex": "#000000",
     "source": "#2B3116",
-    "count": 7427,
+    "count": 7479,
     "keep": true
    }
   ]
@@ -409,20 +409,20 @@
     "name": "Red",
     "hex": "#C12E1F",
     "source": "#95250E",
-    "count": 58352
+    "count": 58372
    },
    {
     "name": "Sunflower Yellow",
     "hex": "#FEC600",
     "source": "#C08316",
-    "count": 37642,
+    "count": 37631,
     "keep": true
    },
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#94530F",
-    "count": 11148,
+    "source": "#96540F",
+    "count": 11135,
     "keep": true
    }
   ]
@@ -466,14 +466,14 @@
     "name": "Black",
     "hex": "#000000",
     "source": "#261716",
-    "count": 57831,
+    "count": 57830,
     "keep": true
    },
    {
     "name": "Red",
     "hex": "#C12E1F",
     "source": "#B00101",
-    "count": 40215
+    "count": 40219
    },
    {
     "name": "Light Gray",
@@ -492,13 +492,13 @@
     "name": "Gray",
     "hex": "#8E9089",
     "source": "#4C4B44",
-    "count": 73319
+    "count": 73304
    },
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#2D483F",
-    "count": 11609,
+    "source": "#2E4840",
+    "count": 11607,
     "keep": true
    },
    {
@@ -531,7 +531,7 @@
    {
     "name": "Gold",
     "hex": "#E4BD68",
-    "source": "#AB8A37",
+    "source": "#AB8A38",
     "count": 52346,
     "keep": true
    },
@@ -539,14 +539,14 @@
     "name": "Brown",
     "hex": "#9D432C",
     "source": "#75301B",
-    "count": 39989,
+    "count": 40002,
     "keep": true
    },
    {
     "name": "Black",
     "hex": "#000000",
     "source": "#976830",
-    "count": 9897,
+    "count": 9891,
     "keep": true
    }
   ]
@@ -618,14 +618,14 @@
     "name": "Cobalt Blue",
     "hex": "#0056B8",
     "source": "#155173",
-    "count": 48171,
+    "count": 48167,
     "keep": true
    },
    {
     "name": "Gold",
     "hex": "#E4BD68",
     "source": "#8B6839",
-    "count": 19769,
+    "count": 19764,
     "keep": true
    },
    {
@@ -645,8 +645,8 @@
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#4D4F5C",
-    "count": 11168,
+    "source": "#4D4F5B",
+    "count": 11164,
     "keep": true
    }
   ]
@@ -743,7 +743,7 @@
     "name": "Black",
     "hex": "#000000",
     "source": "#2C2824",
-    "count": 63702
+    "count": 63720
    },
    {
     "name": "Red",
@@ -755,7 +755,7 @@
     "name": "Dark Gray",
     "hex": "#545454",
     "source": "#272420",
-    "count": 4320,
+    "count": 4311,
     "keep": true
    }
   ]
@@ -838,20 +838,20 @@
     "name": "Gold",
     "hex": "#E4BD68",
     "source": "#D2B356",
-    "count": 43173
+    "count": 43169
    },
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#695F45",
-    "count": 36655,
+    "source": "#6A6046",
+    "count": 36702,
     "keep": true
    },
    {
     "name": "Gray",
     "hex": "#8E9089",
     "source": "#717171",
-    "count": 26931,
+    "count": 26890,
     "keep": true
    }
   ]
@@ -863,21 +863,21 @@
    {
     "name": "Yellow",
     "hex": "#F4EE2A",
-    "source": "#CDB41C",
-    "count": 35540
+    "source": "#CCB31C",
+    "count": 35596
    },
    {
     "name": "Cocoa Brown",
     "hex": "#6F5034",
-    "source": "#836011",
-    "count": 13417,
+    "source": "#826011",
+    "count": 13485,
     "keep": true
    },
    {
     "name": "White",
     "hex": "#FFFFFF",
-    "source": "#EAEBEB",
-    "count": 12925
+    "source": "#EAEBEC",
+    "count": 12910
    },
    {
     "name": "Mistletoe Green",
@@ -900,8 +900,8 @@
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#292123",
-    "count": 7354
+    "source": "#292124",
+    "count": 7242
    }
   ]
  },
@@ -990,15 +990,15 @@
    {
     "name": "Gray",
     "hex": "#8E9089",
-    "source": "#898480",
-    "count": 16639,
+    "source": "#8B8581",
+    "count": 16620,
     "keep": true
    },
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#392430",
-    "count": 13794,
+    "source": "#38232F",
+    "count": 13804,
     "keep": true
    }
   ]
@@ -1043,14 +1043,14 @@
     "name": "Cocoa Brown",
     "hex": "#6F5034",
     "source": "#7C5932",
-    "count": 75055,
+    "count": 75121,
     "keep": true
    },
    {
     "name": "Gold",
     "hex": "#E4BD68",
     "source": "#9B7848",
-    "count": 53017,
+    "count": 52937,
     "keep": true
    }
   ]
@@ -1095,20 +1095,20 @@
     "name": "Brown",
     "hex": "#9D432C",
     "source": "#7B532C",
-    "count": 69727
+    "count": 69787
    },
    {
     "name": "Gold",
     "hex": "#E4BD68",
-    "source": "#98753F",
-    "count": 22786,
+    "source": "#987540",
+    "count": 22722,
     "keep": true
    },
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#8E6D38",
-    "count": 10965,
+    "source": "#8F6D39",
+    "count": 10962,
     "keep": true
    },
    {
@@ -1128,35 +1128,35 @@
     "name": "Gray",
     "hex": "#8E9089",
     "source": "#9F8E72",
-    "count": 36261,
+    "count": 36322,
     "keep": true
    },
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#2D240E",
-    "count": 21421,
+    "source": "#2D230E",
+    "count": 21400,
     "keep": true
    },
    {
     "name": "Brown",
     "hex": "#9D432C",
     "source": "#743817",
-    "count": 21365,
+    "count": 21374,
     "keep": true
    },
    {
     "name": "Gold",
     "hex": "#E4BD68",
-    "source": "#B5872B",
-    "count": 17077,
+    "source": "#B5882B",
+    "count": 16981,
     "keep": true
    },
    {
     "name": "Yellow",
     "hex": "#F4EE2A",
-    "source": "#B09403",
-    "count": 9727,
+    "source": "#B09303",
+    "count": 9773,
     "keep": true
    }
   ]
@@ -1247,14 +1247,14 @@
     "name": "Cyan",
     "hex": "#0086D6",
     "source": "#447291",
-    "count": 65850,
+    "count": 65853,
     "keep": true
    },
    {
     "name": "Gold",
     "hex": "#E4BD68",
-    "source": "#A9905A",
-    "count": 36854,
+    "source": "#AA905A",
+    "count": 36844,
     "keep": true
    },
    {
@@ -1444,20 +1444,20 @@
     "name": "Sunflower Yellow",
     "hex": "#FEC600",
     "source": "#A27F14",
-    "count": 67634,
+    "count": 67631,
     "keep": true
    },
    {
     "name": "Red",
     "hex": "#C12E1F",
     "source": "#7F2825",
-    "count": 42365
+    "count": 42374
    },
    {
     "name": "Black",
     "hex": "#000000",
     "source": "#643921",
-    "count": 9493,
+    "count": 9495,
     "keep": true
    },
    {
@@ -1477,21 +1477,21 @@
     "name": "Dark Gray",
     "hex": "#545454",
     "source": "#444341",
-    "count": 56927,
+    "count": 56947,
     "keep": true
    },
    {
     "name": "Gold",
     "hex": "#E4BD68",
     "source": "#AD8C3F",
-    "count": 39453,
+    "count": 39428,
     "keep": true
    },
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#5C4D31",
-    "count": 9166,
+    "source": "#5B4D30",
+    "count": 9161,
     "keep": true
    }
   ]
@@ -1608,13 +1608,13 @@
     "name": "Navy Blue",
     "hex": "#0C2340",
     "source": "#3A576A",
-    "count": 76662
+    "count": 76673
    },
    {
     "name": "Gold",
     "hex": "#E4BD68",
     "source": "#B4944A",
-    "count": 28733,
+    "count": 28727,
     "keep": true
    }
   ]
@@ -1667,20 +1667,20 @@
     "name": "Bronze",
     "hex": "#847D48",
     "source": "#937648",
-    "count": 65670
+    "count": 65642
    },
    {
     "name": "Brown",
     "hex": "#9D432C",
     "source": "#611A10",
-    "count": 34252,
+    "count": 34217,
     "keep": true
    },
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#45301C",
-    "count": 12533,
+    "source": "#46311D",
+    "count": 12599,
     "keep": true
    }
   ]
@@ -1693,13 +1693,13 @@
     "name": "White",
     "hex": "#FFFFFF",
     "source": "#D2D1D0",
-    "count": 73591
+    "count": 73620
    },
    {
     "name": "Gold",
     "hex": "#E4BD68",
-    "source": "#B28427",
-    "count": 16507,
+    "source": "#B38427",
+    "count": 16487,
     "keep": true
    },
    {
@@ -1711,8 +1711,8 @@
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#A27E40",
-    "count": 3198,
+    "source": "#A27D3D",
+    "count": 3189,
     "keep": true
    }
   ]
@@ -1828,13 +1828,13 @@
     "name": "Mistletoe Green",
     "hex": "#3F8E43",
     "source": "#2E6322",
-    "count": 70676
+    "count": 70671
    },
    {
     "name": "Sunflower Yellow",
     "hex": "#FEC600",
     "source": "#C29B2C",
-    "count": 32143,
+    "count": 32139,
     "keep": true
    },
    {
@@ -1853,14 +1853,14 @@
    {
     "name": "Sunflower Yellow",
     "hex": "#FEC600",
-    "source": "#C4AD25",
-    "count": 40954
+    "source": "#C5AD25",
+    "count": 40927
    },
    {
     "name": "Cobalt Blue",
     "hex": "#0056B8",
     "source": "#094590",
-    "count": 40496
+    "count": 40541
    },
    {
     "name": "Cyan",
@@ -1872,13 +1872,13 @@
     "name": "Navy Blue",
     "hex": "#0C2340",
     "source": "#0C1121",
-    "count": 6928
+    "count": 6907
    },
    {
     "name": "Cocoa Brown",
     "hex": "#6F5034",
     "source": "#493E18",
-    "count": 3539
+    "count": 3536
    }
   ]
  },
@@ -1890,14 +1890,14 @@
     "name": "Gold",
     "hex": "#E4BD68",
     "source": "#B78B22",
-    "count": 55730,
+    "count": 55717,
     "keep": true
    },
    {
     "name": "Cyan",
     "hex": "#0086D6",
-    "source": "#137496",
-    "count": 28521
+    "source": "#147495",
+    "count": 28742
    },
    {
     "name": "Red",
@@ -1908,8 +1908,8 @@
    {
     "name": "Black",
     "hex": "#000000",
-    "source": "#635C3A",
-    "count": 8825,
+    "source": "#69613D",
+    "count": 8614,
     "keep": true
    }
   ]
@@ -1934,7 +1934,7 @@
     "name": "Black",
     "hex": "#000000",
     "source": "#130707",
-    "count": 6480
+    "count": 6491
    }
   ]
  },
