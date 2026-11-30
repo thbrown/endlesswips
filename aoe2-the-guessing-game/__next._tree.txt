@@ -2,4 +2,4 @@
 :HL["/_next/static/css/3db5a0920d08ce07.css","style"]
 :HL["https://img.endlesswips.com/51106448340_e42b02868e_o.png","image"]
 :HL["https://img.endlesswips.com/51054104906_c44b81f6a5_o.png","image"]
-0:{"buildId":"EUshVKHwZaL96Fceeu9Jz","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"aoe2-the-guessing-game","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"H329ZIbedG9jbw0GqzLDQ","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"aoe2-the-guessing-game","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
